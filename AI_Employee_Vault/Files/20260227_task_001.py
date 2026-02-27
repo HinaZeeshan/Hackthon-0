@@ -1,0 +1,1 @@
+"write a post of 5 line for linkdin about computer science"

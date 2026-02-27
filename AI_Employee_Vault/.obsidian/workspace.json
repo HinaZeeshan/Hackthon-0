@@ -1,0 +1,197 @@
+{
+  "main": {
+    "id": "36801609dce84cfa",
+    "type": "split",
+    "children": [
+      {
+        "id": "47bf33175ca5174a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "73601c48dcc0ebe9",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1f5313e5e03bce79",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b93ee9f85b91808",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "25235f06a6d4a657",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "9ca0c74b341368b0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "85dc8f12af844b51",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d35a65f985038e3b",
+    "type": "split",
+    "children": [
+      {
+        "id": "f6b4565bbf315c36",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ea4f694ca2ab5b91",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ce1ea3540b51ad20",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e0f2a73cfee3dfab",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "53745fd0ddc7af88",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c9dffc504e5c45fc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "73601c48dcc0ebe9",
+  "lastOpenFiles": [
+    "Done/LinkedIn_Post_ComputerScience_20260227.md",
+    "Done/FILE_task_001_20260227_101622.md",
+    "Needs_Action/FILE_task_001_20260227_101622.md",
+    "Files/20260227_task_001.py",
+    "Inbox/Drop/task_001.py",
+    "Done/FILE_test_20260227_100211.md",
+    "Done/FILE_test_20260227_095818.md",
+    "Needs_Action/FILE_test_20260227_100211.md",
+    "Inbox/Drop/test.py",
+    "Needs_Action/FILE_test_20260227_095818.md",
+    "Files/20260227_test.py",
+    "Files",
+    "Logs/2026-02-27.log",
+    "Inbox/Drop",
+    "Inbox/test.py"
+  ]
+}

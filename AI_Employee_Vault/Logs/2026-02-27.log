@@ -1,0 +1,40 @@
+2026-02-27 09:55:37,471 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-27 09:55:37,472 - FileSystemWatcher - INFO - Vault path: H:\Hackthon-0\AI_Employee_Vault
+2026-02-27 09:55:37,472 - FileSystemWatcher - INFO - Drop folder: H:\Hackthon-0\AI_Employee_Vault\Inbox\Drop
+2026-02-27 09:55:37,475 - FileSystemWatcher - INFO - Watching for new files in: H:\Hackthon-0\AI_Employee_Vault\Inbox\Drop
+2026-02-27 09:55:37,476 - FileSystemWatcher - INFO - Press Ctrl+C to stop
+2026-02-27 09:58:17,891 - FileSystemWatcher - INFO - New file detected: test.py
+2026-02-27 09:58:17,968 - FileSystemWatcher - INFO - Copied file to vault: 20260227_test.py
+2026-02-27 09:58:18,029 - FileSystemWatcher - ERROR - Error processing file H:\Hackthon-0\AI_Employee_Vault\Inbox\Drop\test.py: 'charmap' codec can't encode character '\U0001f4c4' in position 331: character maps to <undefined>
+Traceback (most recent call last):
+  File "H:\Hackthon-0\AI_Employee_Vault\watchers\filesystem_watcher.py", line 162, in process_new_file
+    action_file = self.create_action_file({
+        'source_path': source_path,
+    ...<3 lines>...
+        'category': file_category
+    })
+  File "H:\Hackthon-0\AI_Employee_Vault\watchers\filesystem_watcher.py", line 280, in create_action_file
+    filepath.write_text(content)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Python313\Lib\pathlib\_local.py", line 555, in write_text
+    return PathBase.write_text(self, data, encoding, errors, newline)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\pathlib\_abc.py", line 652, in write_text
+    return f.write(data)
+           ~~~~~~~^^^^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4c4' in position 331: character maps to <undefined>
+2026-02-27 10:00:04,941 - FileSystemWatcher - INFO - FileSystemWatcher stopped by user
+2026-02-27 10:00:34,011 - FileSystemWatcher - INFO - Starting FileSystemWatcher
+2026-02-27 10:00:34,012 - FileSystemWatcher - INFO - Vault path: H:\Hackthon-0\AI_Employee_Vault
+2026-02-27 10:00:34,012 - FileSystemWatcher - INFO - Drop folder: H:\Hackthon-0\AI_Employee_Vault\Inbox\Drop
+2026-02-27 10:00:34,014 - FileSystemWatcher - INFO - Watching for new files in: H:\Hackthon-0\AI_Employee_Vault\Inbox\Drop
+2026-02-27 10:00:34,015 - FileSystemWatcher - INFO - Press Ctrl+C to stop
+2026-02-27 10:02:11,025 - FileSystemWatcher - INFO - New file detected: test.py
+2026-02-27 10:02:11,033 - FileSystemWatcher - INFO - Copied file to vault: 20260227_test.py
+2026-02-27 10:02:11,040 - FileSystemWatcher - INFO - Created action file: FILE_test_20260227_100211.md
+2026-02-27 10:16:22,568 - FileSystemWatcher - INFO - New file detected: task_001.py
+2026-02-27 10:16:22,575 - FileSystemWatcher - INFO - Copied file to vault: 20260227_task_001.py
+2026-02-27 10:16:22,580 - FileSystemWatcher - INFO - Created action file: FILE_task_001_20260227_101622.md
